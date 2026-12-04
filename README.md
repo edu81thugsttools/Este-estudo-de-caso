@@ -1,4 +1,4 @@
-# Estudo-de-caso
+# Estudo-de-Caso
 Este estudo de caso foi desenhado para provar na prática como você resolve o maior medo das empresas ao adotar IA .A imprevisibilidade e a quebra de integração em sistemas críticos.
 
 
