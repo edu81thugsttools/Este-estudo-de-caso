@@ -1,5 +1,5 @@
 # Este-estudo-de-caso
-a imprevisibilidade e a quebra de integração em sistemas críticos.
+Este estudo de caso foi desenhado para provar na prática como você resolve o maior medo das empresas ao adotar IA .A imprevisibilidade e a quebra de integração em sistemas críticos.
 
 
 # 🛡️ Estudo de Caso: Pipeline de Diagnóstico Técnico e Triagem Determinística com IA
